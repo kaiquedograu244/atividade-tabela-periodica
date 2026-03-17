@@ -1,0 +1,67 @@
+* {
+    margin: 0;
+}
+
+table {
+    font-family: Arial, Helvetica, sans-serif;
+    width: 90%;
+    margin: auto;
+    table-layout: fixed;
+}
+
+td {
+    table-layout: fixed;
+    height: 10vh;
+}
+
+.borda {
+    border: 1px solid black;
+    text-align: center;
+}
+
+div {
+    text-align: left;
+    padding-left: 5px;
+}
+
+.naometais {
+    background-color: rgba(152, 231, 99, 0.788);
+}
+
+.metaisalcalinos {
+    background-color: rgb(255, 196, 0);
+}
+
+.metaisterrosos {
+    background-color: rgb(255, 230, 0);
+}
+
+.metaisdetransicao {
+    background-color: rgba(218, 28, 75, 0.445);
+}
+
+.outrosmetais {
+    background-color: rgba(19, 107, 134, 0.445);
+}
+
+.semimetais {
+    background-color: rgba(25, 180, 147, 0.445);
+}
+
+.halogenios {
+    background-color: rgba(67, 253, 253, 0.445);
+}
+
+.gasesnobres {
+    background-color: rgba(0, 153, 255, 0.705);
+}
+
+.lantanideos {
+    text-align: center;
+    background-color: rgba(52, 10, 129, 0.486);
+}
+
+.actinideos {
+    text-align: center;
+    background-color: rgba(183, 57, 255, 0.356);
+}
